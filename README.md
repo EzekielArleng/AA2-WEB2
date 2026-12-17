@@ -1,4 +1,4 @@
-# AA1-WEB2
+# AA2-WEB2
 Repositório da atividade avaliativa 2 da disciplina de Desenvolvimento de Software Web 2 (WEB2).  
   
 ### Como rodar
